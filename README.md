@@ -16,7 +16,7 @@ yago = {
     "Cidade":     "Candeias/BA",
     "Cursando":   "Engenharia de Computação",
     "Foco":       ["Engenharia de dados","Análise de Dados", "Business Intelligence"],
-    "Estudando":  "Estatística & Storytelling com Dados",
+    "Estudando":  "Engenharia de dados",
 }
 ```
 
