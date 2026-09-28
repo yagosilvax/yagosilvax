@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=20&pause=1000&color=00FFFF&center=true&vCenter=true&width=650&lines=%3E_+Transformo+dados+em+decis%C3%B5es+estrat%C3%A9gicas;%3E_+Excel+%7C+Power+BI+%7C+Python+%7C+PostgreSQL;%3E_+Sempre+em+aprendizado+constante...)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=20&pause=1000&color=00FFFF&center=true&vCenter=true&width=650&lines=%3E_+Transformo+dados+em+decis%C3%B5es+estrat%C3%A9gicas;%3E_+Excel+%7C+SQL+%7C+Python+%7C+Power+BI;%3E_+Sempre+em+aprendizado+constante...)](https://git.io/typing-svg)
 
 </div>
 
