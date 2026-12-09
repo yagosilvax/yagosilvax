@@ -61,7 +61,7 @@ yago = {
 
 | Projeto | Descrição | Stack |
 |:---|:---|:---:|
-| [Projeto End-To-End](https://github.com/yagosilvax/Controle-de-Estoque--Python) | Operações de leitura, inserção, deleção e atualização | `Python` `PostgreSQL` `Docker` `Airflow`|
+| [Projeto End-To-End](https://github.com/yagosilvax/Data-Enginnering-Remotive-API)| Operações de leitura, inserção, deleção e atualização | `Python` `PostgreSQL` `Docker` `Airflow`|
 | [Pipeline-Olist](https://github.com/yagosilvax/Projeto_Pipeline_ETL) | Pipeline completo de dados com a base Olist | `Power BI` `SQL` `Python` |
 | [Análise de Vendas - Superstore](https://github.com/yagosilvax/Superstore-Analytics-SQL-Power-BI-Case) | Análise de dados da Superstore com dashboards | `SQL` `Power BI` |
 
